@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://thefrenchledger.com/sitemap.xml
