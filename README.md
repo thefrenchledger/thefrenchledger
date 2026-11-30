@@ -16,9 +16,9 @@ The original upload, `the french (1).png`, is preserved in the repository. The d
 
 Inter is used for all live website text, including the H1. The logo is displayed as artwork, preserving its original Sifonn lettering; no separate Sifonn webfont file is needed for this version.
 
-## Contact form
+## Contact details
 
-The contact form uses Netlify Forms and redirects to `thank-you.html`. Submissions are available in the Netlify site's Forms area. Add notification preferences in Netlify if you want new submissions sent to an email address. The form asks visitors not to include sensitive financial details.
+The contact section provides a `mailto:` link to `max@thefrenchledger.com` and a `tel:` link for `0487 358 464`. It does not collect enquiries through a website form.
 
 ## Publish
 

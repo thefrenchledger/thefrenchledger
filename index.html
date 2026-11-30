@@ -156,8 +156,8 @@
           <p>Catch-up support can begin with a quick overview of what has been recorded and what still needs attention, then a practical plan for getting things back in order.</p>
         </details>
         <details>
-          <summary>What should I include in my enquiry?<span aria-hidden="true">+</span></summary>
-          <p>A short summary of your business and the bookkeeping help you’re looking for is plenty to start. Please don’t send bank details, passwords or customer financial information through this form.</p>
+          <summary>What should I include in your enquiry?<span aria-hidden="true">+</span></summary>
+          <p>A short summary of your business and the bookkeeping help you’re looking for is plenty to start. Please don’t email bank details, passwords or sensitive customer information.</p>
         </details>
       </div>
     </section>
@@ -170,28 +170,22 @@
           <p>Tell me a little about what you need. We can start with the numbers that are on your mind.</p>
           <div class="contact-note"><span class="note-icon" aria-hidden="true">✳</span><span>No pressure, no paperwork pile.<br>Just a first conversation.</span></div>
         </div>
-        <form class="contact-form" name="enquiry" method="POST" action="/thank-you.html" data-netlify="true" netlify-honeypot="bot-field">
-          <input type="hidden" name="form-name" value="enquiry">
-          <div class="honeypot" aria-hidden="true"><label>Leave this field empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></div>
-          <div class="form-row">
-            <label for="name">Your name <span aria-hidden="true">*</span></label>
-            <input id="name" name="name" type="text" autocomplete="name" required>
+        <address class="contact-details">
+          <p class="contact-details-intro">Choose the way that works best for you.</p>
+          <div class="contact-methods">
+            <a class="contact-method" href="mailto:max@thefrenchledger.com">
+              <span class="contact-method-label">Email</span>
+              <span class="contact-method-value">max@thefrenchledger.com</span>
+              <span class="contact-method-icon" aria-hidden="true">↗</span>
+            </a>
+            <a class="contact-method" href="tel:+61487358464">
+              <span class="contact-method-label">Phone</span>
+              <span class="contact-method-value">0487 358 464</span>
+              <span class="contact-method-icon" aria-hidden="true">↗</span>
+            </a>
           </div>
-          <div class="form-row">
-            <label for="email">Email address <span aria-hidden="true">*</span></label>
-            <input id="email" name="email" type="email" autocomplete="email" required>
-          </div>
-          <div class="form-row">
-            <label for="business">Business name <span class="optional">Optional</span></label>
-            <input id="business" name="business" type="text" autocomplete="organization">
-          </div>
-          <div class="form-row">
-            <label for="message">What would you like help with? <span aria-hidden="true">*</span></label>
-            <textarea id="message" name="message" rows="4" required></textarea>
-          </div>
-          <p class="form-privacy">Please don’t include bank details, passwords or sensitive customer information.</p>
-          <button class="button button-dark submit-button" type="submit">Send enquiry <span aria-hidden="true">↗</span></button>
-        </form>
+          <p class="contact-details-note">For your privacy, please don’t email bank details, passwords or sensitive customer information.</p>
+        </address>
       </div>
     </section>
   </main>
