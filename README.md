@@ -10,11 +10,11 @@ A small static website for Netlify. There is no build step or framework.
 - Logo shown on the site: `assets/the-french-ledger-logo.png`
 - Social-share image: `assets/the-french-ledger-social.png`
 
-The original upload, `the french (1).png`, is preserved in the repository. The site uses a cropped copy in `assets/` so it can be updated without changing the original.
+The original upload, `the french (1).png`, is preserved in the repository. The displayed copy trims only the surrounding empty blue margin; the logo artwork and its colours are unchanged.
 
-## Add the Sifonn font
+## Typography
 
-The heading style is wired to load `assets/fonts/Sifonn.woff2`. If you have a webfont file that you are licensed to use, upload it to that exact path in GitHub. Until then, headings fall back to Inter. Inter is loaded from Google Fonts; the page remains readable if that external font service is unavailable.
+Inter is used for all live website text, including the H1. The logo is displayed as artwork, preserving its original Sifonn lettering; no separate Sifonn webfont file is needed for this version.
 
 ## Contact form
 
@@ -24,6 +24,6 @@ The contact form uses Netlify Forms and redirects to `thank-you.html`. Submissio
 
 The Netlify site is connected to this GitHub repository's `main` branch. A push to `main` starts the deployment automatically. The site is configured for `https://thefrenchledger.com`.
 
-## Colour note
+## Colour palette
 
-The logo and requested hero blue use `#7e9eff`. The supplied text and white colours had five digits, which CSS does not accept; this implementation uses the standard intended values `#000000` and `#ffffff`.
+The confirmed palette is hero blue `#7e9eff`, white `#ffffff`, and black `#000000`.
